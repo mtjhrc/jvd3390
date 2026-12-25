@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <!-- Tuya credentials and cached token are Keystore-encrypted; keep them off-device anyway. -->
+    <exclude domain="file" path="datastore/tuya_settings.preferences_pb" />
+</full-backup-content>

@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">JVD3390</string>
+    <string name="app_name_tall">JVD3390 (column)</string>
+    <string name="app_name_compact">JVD3390 (strip)</string>
+    <string name="widget_description">Live indoor and outdoor readings from your Tuya weather station.</string>
+    <string name="widget_description_tall">Column-mode weather station widget: stacked indoor and outdoor readings.</string>
+    <string name="widget_description_compact">Compact strip: big temperature and humidity numbers only.</string>
+</resources>
